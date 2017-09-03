@@ -26,3 +26,60 @@ Travis: plataforma open source pra integração contínua e teste automatizado q
 Atomist: Atomist é uma plataforma que integra com Slack para mostrar para todo seu time o andamento do seu projeto, desde commit até produção, builds etc. Pode fazer merges e pull requests através do chat do slack.
 
 Loggly: é um serviço que produz logs e análise da sua aplicação e dos dados da sua máquina. Ele faz um monitoramento proativo da sua aplicação, com busca de problemas e ajuda na resolução deles.
+
+### (d), (e), (f)  
+#### App Definition & Development  
+**Database & Data Warehouse**  
+MongoDB  
+**Streaming**  
+Kafka  
+**SCM**  
+GitHub  
+**Registry Services**  
+Docker Registry  
+**Application Definition**  
+Docker Composer  
+#### Orchestration & Management  
+**Scheduling & Orchestration**  
+Docker Swarm  
+**Coordination & Service Discovery**  
+SkyDNS  
+**Service Management**  
+Datawire  
+#### Runtime  
+**Cloud-native Storage**  
+Minio  
+**Container Runtime**  
+Cri-o  
+**Cloud-native Network**  
+Cumulus  
+#### Provisioning  
+**Bare Metal**  
+OpenStack
+**Inf Automation**  
+INFRAKIT  
+**Host Management / Tooling**  
+Ansible  
+**CI/CD**  
+Jenkins  
+**CI/CD Security**  
+Anchore  
+#### Public Cloud
+DigitalOcean  
+#### Plataforms
+**PaaS / Container Service**  
+Ubuntu  
+**Serverless/Event Based**  
+Firebase  
+#### Observability & Analysis  
+**Monitoring**   
+Datadog  
+**Logging**  
+graylog  
+**Tracing**  
+OpenTracing  
+
+
+
+### Atividade Supervisionada  
+Julgo ser necessário conhecer boa parte desses serviços para estar sempre atualizado com as tendências e exigências do mercado. Reconheço que a forma como faço software hoje é completamente diferente do mercado e das grandes empresas de software que trabalham com grande volume de dados e preciso me atualizar para ser competitivo e fazer software de qualidade.
