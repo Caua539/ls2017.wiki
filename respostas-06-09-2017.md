@@ -32,3 +32,23 @@ MongoDB é um banco de dados orientado a documentos, classificado como NoSQL, us
 
 **Spring MVC**  
 Spring MVC é um framework com arquitetura Model-View-Controller que é usado para desenvolver aplicações web flexíveis e com baixo acoplamento.  
+
+**JHipster**  
+JHipster é uma plataforma de desenvolvimento para desenvolver e publicar aplicações web que utilizam Spring Boot como server-side e Angular como client-side, utilizando de microserviços Spring.  
+
+**Jpro.io**  
+jpro é uma tecnologia para executar javaFX no navegador sem o uso de plugins. O JavaFX roda no servidor e é mapeado para o navegador, sendo altamente otimizado, sem lags. Ele é mais seguro do que plugins Java pois roda dentro do servidor, oferecendo proteção de IP, por exemplo.  
+
+**Kotlin**  
+Kotlin é uma linguagem de programação para a JVM com tipagem estática, interoperável com Java e Android. Ele é pensado para diminuir a quantidade de código boilerplate que precisa ser escrito e é capaz de evitar uma gama de erros comuns como 'NullPointerException'.  
+
+**Jenkins**  
+Jenkins é um servidor de automação escrito em Java. Jenkins auxilia a automatizar a parte não-humana do desenvolvimento de software, como compilação, integração e entrega automatizadas.  
+
+**VisualVM**  
+Com o VisualVM é possível monitorar e fazer análise das suas JVMs em tempo real usando gráficos e relatórios. Ele integra diversas outras ferramentas de linha de comando como jconsole, jinfo, jstack, entre outras.  
+
+**Docker**  
+O docker é uma alternativa de virtualização em que o kernel da máquina hospedeira é compartilhado com a máquina virtualizada ou o software em operação, portanto um desenvolvedor pode agregar a seu software a possibilidade de levar as bibliotecas e outras dependências do seu programa junto ao software com menos perda de desempenho do que a virtualização do hardware de um servidor completo. Assim, o docker torna operações em uma infraestrutura como serviços web mais intercambiável, eficientes e flexíveis.  
+
+
