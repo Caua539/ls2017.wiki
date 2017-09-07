@@ -51,4 +51,19 @@ Com o VisualVM é possível monitorar e fazer análise das suas JVMs em tempo re
 **Docker**  
 O docker é uma alternativa de virtualização em que o kernel da máquina hospedeira é compartilhado com a máquina virtualizada ou o software em operação, portanto um desenvolvedor pode agregar a seu software a possibilidade de levar as bibliotecas e outras dependências do seu programa junto ao software com menos perda de desempenho do que a virtualização do hardware de um servidor completo. Assim, o docker torna operações em uma infraestrutura como serviços web mais intercambiável, eficientes e flexíveis.  
 
+**Weka**  
+Weka é uma coleção de algoritmos de apredizado de máquina para tarefas de mineração de dados. Os algoritmos podem ser aplicados diretamente no conjunto de dados ou chamados a partir do seu código Java. Contém ferramentas para pré-processamento de dados, classificação, regressão etc.  
+
+**CloudBees Jenkins Enterprise**  
+Provém funcionalidades do Jenkins para nível de larga escala para grandes empresas, como Integração e Entrega Contínuas.  
+
+**Go**  
+Go é uma linguagem de programação criada pelo Google em 2007. É uma linguagem compilada e possui tipagem estática, com coletor de lixo e escrita estruturada. É bom para construção de programas flexíveis e modulares.  
+
+**Git**  
+Git é um sistema de controle de versão distribuído e gerenciamento de artefatos de software. Cada workplace do git é um repositório com histórico completo e total habilidade de acompanhamento de revisões, lançamento de releases. É um software livre, criado pelo mesmo criador do Linux, Linus Torvalds.  
+
+### (c) agora que já conhece provavelmente tecnologias antes “inexistentes”, escreva um parágrafo para responder a seguinte pergunta: Por que você usaria algumas das “novas” tecnologias?  
+
+Eu usaria as novas tecnologias para otimizar minha performance ao desenvolver aplicações no ambiente JVM. No momento, tenho experiência com poucas dessas tecnologias, mas estou certo de que conhecer pelo menos as mais usadas é fundamental para me solidificar como um desenvolvedor ou engenheiro de software proficiente e apto a pegar projetos de empresas respeitadas no mercado. As tecnologias apresentadas quase todas se centralizam em um conceito: ganhar tempo. Ganhar tempo em engenharia de software é algo fundamental pois pode-se focar em coisas mais importantes dentro do processo de desenvolvimento.
 
