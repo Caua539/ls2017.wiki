@@ -1,0 +1,2 @@
+## Técnicas  
+client-directed query
