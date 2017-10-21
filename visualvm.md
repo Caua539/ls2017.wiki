@@ -1,0 +1,3 @@
+A visualVM é uma ferramenta que acompanha o JDK utilizada para exibir informações como vazamento de memória, espaço no heap, consumo de CPU, classes inicializadas, threads, entre outras. Isso auxilia os desenvolvedores a descobrir quais partes de sua aplicação estão consumindo mais recursos e poder reagir a isso.
+
+*A aplicação utilizada para realização dos testes for a própria VisualVM, pois o programa também é executado numa JVM e permite se auto-monitorar. As capturas se encontram na seguinte pasta: https://github.com/Caua539/ls2017/tree/master/visualVMcapturas.*

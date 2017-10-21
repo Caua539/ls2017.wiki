@@ -1,6 +1,6 @@
-##Ferramenta Escolhida:  
+## Ferramenta Escolhida:  
 Stan4j  
-##Funcionalidades:  
+## Funcionalidades:  
     Análise da estrutura do código  
     Análise de dependências  
     Detecção das falhas de design  
